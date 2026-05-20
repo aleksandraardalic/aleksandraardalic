@@ -1,8 +1,8 @@
 # Aleksandra Ardalic
 
-Senior Backend & Cloud Engineer.
+Backend & Cloud Engineer.
 
-Focused on backend development, cloud infrastructure, automation and enterprise systems.
+Focused on backend development, cloud infrastructure, automation, monitoring and enterprise systems.
 
 ## Tech Stack
 Java • Spring Boot • Python • AWS • Azure • SQL • Docker • Git
