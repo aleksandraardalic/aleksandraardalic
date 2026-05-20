@@ -15,5 +15,5 @@ Java • Spring Boot • Python • AWS • Azure • SQL • Docker • Git
 - Developer Tools
 
 ## Contact
-LinkedIn: [...](https://www.linkedin.com/in/aleksandra-ardalic-8b91b2161/)
+LinkedIn: https://www.linkedin.com/in/aleksandra-ardalic-8b91b2161/
 Email: aleksandra.aralic.dev.@gmail.com
